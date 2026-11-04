@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.venv-1/
+ENV/
+
+# Environment variables & secrets
+.env
+*.env.local
+
+# ML artifacts / temporary model caches if generated
+# (Note: trained project models in ml/model/ can be checked in if lightweight)
+
+# Logs & temp files
+*.log
+*.tmp
+.pytest_cache/
+.coverage
+htmlcov/
